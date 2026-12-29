@@ -9,14 +9,14 @@
 
 ### 학습 정리
 - [데이터 모델링](til/data-modeling.md)
-- [리눅스 핵심 요약](W1/리눅스_핵심요약.md)
-- [리눅스 기초 노트북](W1/리눅스_기초.ipynb)
+- [리눅스 핵심 요약](til/linux.md)
+- [리눅스 기초 노트북](til/linux/리눅스_기초.ipynb)
 
 ### 미션 기록
-- [W1M0 SQL 노트북](W1/M0/W1M0.ipynb)
+- [W1M0 SQL 기초](missions/w1m0.md)
 - [W1M1 미션 기록](missions/w1m1.md)
-- [W1M2 Ubuntu와 MySQL](W1/M2/README.md)
-- [W1M3 Sakila 분석과 검증](W1/M3/README.md)
+- [W1M2 Ubuntu와 MySQL](missions/w1m2.md)
+- [W1M3 Sakila 분석과 검증](missions/w1m3.md)
 
 ## 기록 원칙
 - 학습 내용은 개념과 실습 예시를 함께 정리합니다.

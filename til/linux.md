@@ -34,3 +34,5 @@ tail -n +2 rentals.csv | cut -d, -f3 | sort | uniq -c | sort -rn | head -n 1
 - `|`는 다음 명령으로 전달하고 `>`는 파일을 덮어쓰며 `>>`는 끝에 추가한다.
 - `awk -F, 'NR > 1 && $3 == $4' rentals.csv`는 출발과 반납 장소가 같은 3행을 출력한다.
 - `wc -l`은 줄바꿈 수를 센다. 이 파일은 헤더까지 9줄이다.
+
+[리눅스 기초 실습 노트북](linux/리눅스_기초.ipynb)
